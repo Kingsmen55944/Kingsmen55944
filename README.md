@@ -1,12 +1,11 @@
-- 👋 Hi, I’m @Kingsmen55944
-- 👀 I’m interested in copywriting 
-- 🌱 I’m currently learning ...
-- 💞️ I’m looking to collaborate on ...
-- 📫 How to reach me ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+# 👋 Hi, I'm Kingsmen
 
-<!---
-Kingsmen55944/Kingsmen55944 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+I'm an aspiring **Cloud & DevOps Engineer** passionate about building, deploying, and securing modern web applications.
+
+* ☁️ I'm interested in **Cloud Computing, DevOps & Cloud Security**
+* 🌱 I'm currently learning **AWS, Linux, Git, GitHub & DevOps Automation**
+* 💻 I build and deploy **responsive websites**
+* 🔧 I'm learning **CI/CD, infrastructure automation & cloud deployment**
+* 🤝 I'm open to **collaboration, freelance projects & employment opportunities**
+* 📫 You can reach me through my **portfolio or GitHub**
+* ⚡ Fun fact: **I'm learning cloud technology one step at a time and turning what I learn into real projects.**
